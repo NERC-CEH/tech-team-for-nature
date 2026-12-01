@@ -36,7 +36,7 @@ Acoustic monitoring helps reveal which birds live in a place, how active bats ar
 
 **Processing:** AI models, such as BirdNET and Perch for birds and BatDetect2 for bats, find and name the calls. Acoustic indices summarise the whole soundscape. Experts then check a sample, so the species lists can be trusted.
 
-**Results:** species found at each site, how often they call, biodiversity indicators, and evidence for restoration and long-term change. Recordings can also become [videos and soundscapes](https://github.com/NERC-CEH/ceh-biomonitoring#5-visualisation) to share.
+**Results:** species found at each site, how often they call, biodiversity indicators, and evidence for restoration and long-term change. Recordings can also become [videos and soundscapes](https://github.com/NERC-CEH/ceh-biomonitoring#6-visualisation) to share.
 
 Acoustic monitoring sits alongside our imaging systems, so together they give a fuller picture: what is seen, what is heard, and the environmental context.
 
